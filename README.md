@@ -62,8 +62,4 @@ Model evaluation is performed using the test dataset. Detailed performance resul
 4. Run the notebook cells sequentially.
 5. Review the model performance and evaluation results.
 
-## 9. Limitations
-
-The model is developed using single-channel EEG data. Further validation using independent datasets and different clinical populations is required before clinical implementation.
-
 This project is developed for educational purposes and is not intended for clinical diagnosis.
