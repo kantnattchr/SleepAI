@@ -64,28 +64,24 @@ Model evaluation is performed using the test dataset. Detailed performance resul
 
 This project is developed for educational purposes and is not intended for clinical diagnosis.
 
-## Inference Using the Pretrained Model
+## Inference
 
-The trained SleepAI model is provided as `SleepAI.pt`, allowing users to perform sleep stage classification without retraining the model.
+Inference is performed on the held-out test dataset using the trained CNN model. The model takes a 30-second Fpz-Cz EEG epoch sampled at 100 Hz (3,000 samples) and classifies it into one of five sleep stages: Wake, N1, N2, N3, or REM.
 
-To perform inference:
+The predicted sleep stages are compared with expert-scored sleep stages to evaluate model performance.
 
-1. Open `SleepAI.ipynb`.
-2. Run the required library imports, data preprocessing, and model architecture cells.
-3. Load the pretrained model from `SleepAI.pt`.
-4. Run the inference section to predict the sleep stage of an example EEG epoch.
-
-The model takes a 30-second Fpz-Cz EEG epoch sampled at 100 Hz (3,000 samples) and classifies it into one of five sleep stages: Wake, N1, N2, N3, or REM.
+The trained model weights and normalization parameters are saved in `SleepAI.pt` for future use without retraining.
 
 ## Example Outputs
 
 The notebook includes the following outputs:
 
-- Training and validation results
+- Training and validation accuracy curves
 - Test accuracy
 - Macro F1-score
 - Cohen's kappa
+- Classification report
 - Confusion matrix
-- Example sleep stage prediction using the pretrained model
+- Comparison of expert-scored and CNN-predicted hypnograms
 
 These outputs demonstrate the performance of the model and its application to automatic sleep stage classification.
